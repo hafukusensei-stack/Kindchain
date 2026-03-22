@@ -1,0 +1,29 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    /* A nice, soft Blue-Purple gradient */
+    background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+.content {
+    margin: 100px auto;
+    width: 400px;
+    background-color: white; 
+    padding: 30px;
+    border-radius: 8px; 
+}
+
+/* Make the table look cleaner inside the box */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 20px;
+    background: white;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+}
